@@ -1,0 +1,48 @@
+## .NET build
+**/bin/
+**/obj/
+**/out/
+**/artifacts/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Visual Studio / Rider / VS Code
+.vs/
+.idea/
+*.rsuser
+*.DotSettings.user
+.vscode/*
+!.vscode/extensions.json
+
+## Secrets & local overrides (never commit)
+.env
+.env.*
+!.env.example
+**/appsettings.*.local.json
+**/secrets.json
+**/Properties/launchSettings.json
+
+## OS / misc
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
+*.tmp
+
+## Docker / local data leftovers
+**/pgdata/
+
+## Test / coverage
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+## NuGet
+**/packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
